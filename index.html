@@ -7,173 +7,7 @@
 <meta name="description" content="RAIL rassemble tout ce dont un grinder a besoin : résultats de toutes tes rooms, sessions, objectifs, planning et un vrai travail mental. Version d'essai gratuite pour Windows.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="fonts/fonts.css">
-<style>
-:root{
-  --bg:#121c16; --bg-2:#0e1611; --surface:#1a2a1e; --surface-2:#21331f;
-  --border:#2e4029; --border-soft:#223123;
-  --text:#f2ecdb; --text-muted:#a3b298; --text-dim:#7d8c72;   /* un cran plus clairs que l'appli (#97a78c, #6b7a61) : textes plus petits sur fond plus sombre, contraste ≥ 4.5:1 */
-  --gold:#c49842; --gold-rgb:196,152,66; --gold-soft:#e0bb55;
-  --green:#8fb573; --ink-rgb:3,7,5;
-  --display:'Fraunces', Georgia, serif;
-  --sans:'Inter', -apple-system, 'Segoe UI', sans-serif;
-  --ease:cubic-bezier(.23,1,.32,1);
-  --wrap:1180px;
-}
-*{box-sizing:border-box;}
-html{scroll-behavior:smooth;scroll-padding-top:84px;}
-body{margin:0;background:var(--bg-2);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;}
-::selection{background:rgba(var(--gold-rgb),.35);color:var(--text);}
-img{display:block;max-width:100%;height:auto;}
-a{color:inherit;}
-h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.01em;}
-p{margin:0;}
-.wrap{width:min(var(--wrap), calc(100% - 64px));margin-inline:auto;}
-:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px;border-radius:4px;}
-.num{font-variant-numeric:tabular-nums;}
-
-/* ── La rambarde : le filet de laiton qui court sous l'en-tête et entre les parties ── */
-.rail{position:relative;height:2px;background:linear-gradient(90deg, rgba(var(--gold-rgb),0), rgba(var(--gold-rgb),.75) 12%, var(--gold-soft) 50%, rgba(var(--gold-rgb),.75) 88%, rgba(var(--gold-rgb),0));}
-.rail::after{content:"";position:absolute;left:var(--mark,50%);top:50%;width:9px;height:9px;background:var(--gold-soft);transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 0 3px var(--bg-2);}
-
-/* ── En-tête ── */
-.top{position:sticky;top:0;z-index:20;background:var(--bg-2);box-shadow:0 10px 24px -18px rgba(var(--ink-rgb),.9);}
-.top-in{display:flex;align-items:center;gap:28px;height:72px;}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
-.brand img{width:30px;height:30px;}
-.brand b{font:900 20px/1 var(--display);letter-spacing:.18em;}
-.top nav{display:flex;gap:26px;margin-left:auto;font-size:15px;}
-.top nav a{text-decoration:none;color:var(--text-muted);transition:color .2s;}
-.top nav a:hover{color:var(--text);}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 15px/1 var(--sans);text-decoration:none;border-radius:999px;transition:background .2s, transform .2s var(--ease), border-color .2s;cursor:pointer;}
-.btn-gold{background:var(--gold);color:var(--bg-2);padding:17px 30px;box-shadow:0 10px 24px -12px rgba(var(--gold-rgb),.65);}
-.btn-gold:hover{background:var(--gold-soft);transform:translateY(-1px);}
-.btn-gold svg{width:18px;height:18px;}
-.btn-line{border:1px solid rgba(var(--gold-rgb),.55);color:var(--text);padding:11px 20px;font-size:14px;}
-.btn-line:hover{border-color:var(--gold-soft);}
-
-/* ── Accroche ── */
-.hero{padding:88px 0 0;overflow:hidden;}
-.hero-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center;}
-.hero h1{font-size:clamp(44px, 4.4vw, 62px);font-weight:900;}
-.hero h1 em{white-space:nowrap;}
-.hero h1 em{font-style:normal;color:var(--gold-soft);}
-.lead{margin-top:26px;font-size:19px;color:var(--text-muted);max-width:33em;}
-.lead b{color:var(--text);font-weight:600;}
-.cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:36px;}
-.cta-note{font-size:14px;color:var(--text-dim);line-height:1.5;}
-.cta-note b{color:var(--gold-soft);font-weight:600;}
-.shot{position:relative;margin:0;border-radius:14px;overflow:hidden;border:1px solid rgba(var(--gold-rgb),.38);background:var(--bg);
-  box-shadow:0 40px 70px -40px rgba(var(--ink-rgb),.95), 0 4px 10px rgba(var(--ink-rgb),.45);}
-.shot img{width:100%;}
-.hero .shot{width:118%;transform:perspective(1800px) rotateY(-7deg);transform-origin:left center;}
-.caption{margin-top:12px;font-size:13px;color:var(--text-dim);}
-.hero-rail{margin-top:96px;}
-
-/* ── Tout au même endroit ── */
-.section{padding:120px 0;}
-.kicker-free h2{font-size:clamp(36px,4vw,56px);max-width:15em;}
-.intro{margin-top:22px;font-size:19px;color:var(--text-muted);max-width:36em;}
-.hub{position:relative;margin-top:64px;display:grid;grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);align-items:center;gap:88px;}
-.scatter{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;align-items:flex-end;}
-.scatter li{padding:11px 18px;border:1px dashed var(--border);border-radius:10px;color:var(--text-muted);font-size:16px;background:var(--bg);
-  position:relative;z-index:1;transition:transform .9s var(--ease), opacity .9s var(--ease);transition-delay:calc(var(--i) * 70ms);}
-.scatter li:nth-child(odd){margin-right:42px;}
-.scatter li:nth-child(3n){margin-right:12px;}
-.medal{position:relative;z-index:2;display:grid;place-items:center;aspect-ratio:1;border-radius:50%;border:1px solid rgba(var(--gold-rgb),.5);background:radial-gradient(closest-side, var(--surface-2), var(--bg) 92%);}
-.medal img{width:62%;}
-.links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;}
-.links path{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;opacity:.55;stroke-dasharray:var(--len);stroke-dashoffset:var(--len);transition:stroke-dashoffset 1s var(--ease);transition-delay:calc(var(--i) * 60ms);}
-.links.is-drawn path{stroke-dashoffset:0;}
-.sections .s svg{width:18px;height:18px;fill:currentColor;vertical-align:-2px;}
-.sections{list-style:none;margin:0;padding:0;display:grid;gap:10px;}
-.sections li{display:flex;align-items:baseline;gap:14px;padding:12px 18px;border:1px solid var(--border);border-radius:10px;background:var(--surface);
-  position:relative;z-index:1;transition:transform .9s var(--ease), opacity .9s var(--ease);transition-delay:calc(300ms + var(--i) * 80ms);}
-.sections .s{font:700 20px/1 var(--display);color:var(--gold-soft);width:20px;text-align:center;}
-.sections b{font-weight:600;}
-.sections span:last-child{color:var(--text-muted);font-size:15px;margin-left:auto;text-align:right;}
-.sections .soon{opacity:.55;}
-.js .hub:not(.is-in) .scatter li{transform:translateX(0);opacity:1;}
-.js .hub.is-in .scatter li{transform:translateX(26px);opacity:.62;}
-.js .hub:not(.is-in) .sections li{transform:translateX(-28px);opacity:.35;}
-.hub-say{margin-top:44px;text-align:center;font:500 22px/1.4 var(--display);color:var(--text);}
-.hub-say em{font-style:normal;color:var(--gold-soft);}
-
-/* ── Les trois points forts ── */
-.pillars{display:grid;gap:120px;}
-.pillar{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:64px;align-items:center;}
-.pillar:nth-child(even){grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);}
-.pillar .is-tall{max-width:440px;margin-inline:auto;width:100%;}
-.pillar:nth-child(even) .p-text{order:2;}
-.suit{display:block;font:700 34px/1 var(--display);color:var(--gold);margin-bottom:18px;}
-.pillar h3{font-size:clamp(30px,3vw,42px);}
-.pillar p{margin-top:18px;color:var(--text-muted);font-size:18px;}
-.facts{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;}
-.facts li{position:relative;padding-left:26px;font-size:16px;}
-.facts li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:2px;background:var(--gold);}
-
-/* ── Tes données ── */
-.ledger{background:var(--bg);border-block:1px solid var(--border-soft);}
-.ledger-in{display:grid;grid-template-columns:minmax(0,1.25fr) repeat(3,minmax(0,1fr));gap:0;}
-.ledger h2{font-size:clamp(28px,2.6vw,36px);padding:44px 40px 44px 0;}
-.ledger-in > div{padding:44px 32px;border-left:1px solid var(--border);}
-.ledger-in > div b{display:block;font:700 19px/1.2 var(--display);margin-bottom:10px;color:var(--gold-soft);}
-.ledger-in > div p{font-size:16px;color:var(--text-muted);}
-
-/* ── Installer ── */
-.steps{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:st;}
-.steps li{counter-increment:st;padding-top:26px;border-top:2px solid var(--gold);}
-.steps li::before{content:counter(st);display:block;font:900 44px/1 var(--display);color:var(--gold);margin-bottom:16px;}
-.steps h3{font-size:24px;}
-.steps p{margin-top:12px;color:var(--text-muted);font-size:16px;}
-.smart{margin-top:18px;border:1px solid var(--border);border-radius:10px;background:var(--bg);padding:16px 18px;font-size:14px;color:var(--text-muted);}
-.smart b{display:block;color:var(--text);font-weight:600;margin-bottom:8px;}
-.smart span{display:inline-block;margin-top:8px;padding:6px 12px;border:1px solid rgba(var(--gold-rgb),.6);border-radius:6px;color:var(--gold-soft);font-weight:600;}
-.smart span + span{margin-left:6px;}
-
-/* ── Version d'essai ── */
-.trial{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:center;padding:56px 60px;border:1px solid rgba(var(--gold-rgb),.45);border-radius:18px;background:var(--surface);}
-.trial h2{font-size:clamp(32px,3.4vw,46px);}
-.trial p{margin-top:18px;color:var(--text-muted);font-size:18px;}
-.trial .cta{margin-top:0;flex-direction:column;align-items:flex-start;gap:14px;}
-
-/* ── Questions ── */
-.faq{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:64px;}
-.faq h2{font-size:clamp(32px,3.4vw,46px);}
-details{border-bottom:1px solid var(--border);}
-details:first-of-type{border-top:1px solid var(--border);}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:18px;font-weight:600;}
-summary::-webkit-details-marker{display:none;}
-summary::after{content:"+";font:400 26px/1 var(--sans);color:var(--gold);transition:transform .3s var(--ease);}
-details[open] summary::after{transform:rotate(45deg);}
-details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
-
-/* ── Pied ── */
-.foot{padding:72px 0 56px;text-align:center;}
-.foot img{width:92px;margin:0 auto 22px;}
-.foot .tag{font:italic 500 22px/1.3 var(--display);}
-.foot small{display:block;margin-top:18px;color:var(--text-dim);font-size:13px;}
-
-@media (max-width:1100px){
-  .ledger-in{grid-template-columns:1fr 1fr;} .ledger h2{grid-column:1/-1;padding-bottom:0;}
-  .ledger-in > div:nth-child(even){border-left:0;padding-left:0;}
-}
-@media (max-width:860px){
-  .hero-in,.pillar,.pillar:nth-child(even),.trial,.faq{grid-template-columns:1fr;}
-  .pillar:nth-child(even) .p-text{order:0;}
-  .hero .shot{width:100%;transform:none;}
-  .steps{grid-template-columns:1fr;}
-  .hub{grid-template-columns:1fr;} .scatter{align-items:flex-start;} .scatter li:nth-child(n){margin-right:0;}
-  .medal{width:150px;margin-inline:auto;} .links{display:none;}
-  .top nav{display:none;} .top .btn-line{margin-left:auto;}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto;}
-  *,*::before,*::after{transition:none !important;}
-  .js .hub .scatter li{transform:none !important;opacity:.4 !important;}
-  .js .hub .sections li{transform:none !important;opacity:1 !important;}
-  .links path{stroke-dashoffset:0;}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -181,7 +15,7 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#"><img src="img/logo-mark.webp" alt="" width="30" height="30"><b>RAIL</b></a>
-    <nav aria-label="Sur cette page"><a href="#endroit">Ce que fait RAIL</a><a href="#installer">Installer</a><a href="#questions">Questions</a></nav>
+    <nav aria-label="Sur cette page"><a href="fonctionnalites.html">Fonctionnalités</a><a href="#installer">Installer</a><a href="#questions">Questions</a></nav>
     <a class="btn btn-line" href="#telecharger">Télécharger</a>
   </div>
   <div class="rail" style="--mark:38%"></div>
@@ -235,6 +69,7 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
         </ul>
       </div>
       <p class="hub-say">Un seul endroit, <em>une seule fois.</em></p>
+      <p style="text-align:center"><a class="more" href="fonctionnalites.html">Voir ce que fait chaque section →</a></p>
     </div>
   </section>
 
@@ -250,19 +85,21 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
             <li>Une bankroll par room, avec ses dépôts et ses retraits</li>
             <li>Un virement n'est jamais compté comme un gain ni une perte</li>
           </ul>
+          <a class="more" href="fonctionnalites.html#sessions">En savoir plus →</a>
         </div>
         <div><figure class="shot"><img src="img/pilier-sessions.webp" width="2082" height="644" loading="lazy" alt="Le mois dans Sessions : résultat, tournois joués, ABI, temps de jeu, et la bankroll de chaque room."></figure><p class="caption">Chiffres d'un joueur inventé.</p></div>
       </article>
       <article class="pillar">
         <div class="p-text">
-          <span class="suit" aria-hidden="true">♠</span>
+          <span class="suit" aria-hidden="true"><svg class="clock" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span>
           <h3>Ton schedule, sans le recopier.</h3>
-          <p>Fini les tournois cherchés, copiés et collés un par un dans un tableur. RAIL repère les tournois que tu joues vraiment et crée tout seul ton schedule régulier, jour par jour, à la bonne heure. Tu le modifies quand tu veux.</p>
+          <p>Fini les tournois cherchés, copiés et collés un par un dans un tableur. RAIL repère, dans tes parties, les tournois que tu joues vraiment et crée tout seul ton schedule régulier, jour par jour, à la bonne heure. Tu le modifies quand tu veux.</p>
           <ul class="facts">
             <li>Il suit les changements de chaque room</li>
             <li>Tes tournois du soir classés : haute, moyenne, faible priorité</li>
             <li>Séries et festivals mis à jour tout seuls : bientôt</li>
           </ul>
+          <a class="more" href="fonctionnalites.html#schedule">En savoir plus →</a>
         </div>
         <div><figure class="shot"><img src="img/pilier-schedule.webp" width="2120" height="1287" loading="lazy" alt="Le Schedule d'un vendredi soir : les tournois rangés en trois colonnes, haute, moyenne et faible priorité."></figure><p class="caption">Tournois et joueur inventés.</p></div>
       </article>
@@ -276,6 +113,7 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
             <li>Chaque rang a un but : ton identité, le tilt, apprendre de tes soirées…</li>
             <li>Le travail du mois, de la semaine et du jour, au même endroit</li>
           </ul>
+          <a class="more" href="fonctionnalites.html#mental">En savoir plus →</a>
         </div>
         <div><figure class="shot"><img src="img/pilier-mental.webp" width="2200" height="1368" loading="lazy" alt="Le Parcours mental : six rangs du Neuf à l'As, et les étapes du rang en cours."></figure><p class="caption">Exemple d'un nouveau joueur.</p></div>
       </article>
@@ -289,6 +127,7 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
             <li>Bilan mensuel et bilan annuel</li>
             <li>Comptabilité et impôts dans la même appli</li>
           </ul>
+          <a class="more" href="fonctionnalites.html#cap">En savoir plus →</a>
         </div>
         <div class="is-tall"><figure class="shot"><img src="img/pilier-cap.webp" width="997" height="1232" loading="lazy" alt="Les cibles du mois dans Cap : soirées, hors-table, sport et notes sur 10, avec où tu devrais en être."></figure><p class="caption">Chiffres d'un joueur inventé.</p></div>
       </article>

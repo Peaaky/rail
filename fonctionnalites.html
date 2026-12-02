@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fonctionnalités · RAIL</title>
+<meta name="description" content="Ce que fait chaque partie de RAIL : Dashboard, Sessions, Schedule, Mental, Cap et Comptabilité. Version d'essai gratuite pour Windows.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="img/logo-mark.webp" alt="" width="30" height="30"><b>RAIL</b></a>
+    <nav aria-label="Le site"><a href="fonctionnalites.html" aria-current="page">Fonctionnalités</a><a href="index.html#installer">Installer</a><a href="index.html#questions">Questions</a></nav>
+    <a class="btn btn-line" href="index.html#telecharger">Télécharger</a>
+  </div>
+  <div class="rail no-mark"></div>
+</header>
+
+<main>
+  <section class="f-hero">
+    <div class="wrap f-hero-in">
+      <div>
+        <h1>Six sections.<br> <em>Une seule appli.</em></h1>
+        <p class="lead">Ce que fait chaque partie de RAIL, pour ta soirée comme pour le long terme. Tout ce que tu notes à un endroit sert partout ailleurs.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="https://github.com/Peaaky/rail/releases/latest/download/RAIL-Setup.exe">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 17h12"/></svg>
+            Télécharger pour Windows
+          </a>
+          <p class="cta-note"><b>Version d'essai gratuite</b><br>Windows 10 et 11 · 34 Mo</p>
+        </div>
+      </div>
+      <ol class="f-index" aria-label="Les fonctionnalités">
+        <li><a href="#dashboard"><span class="s">♠</span><span><b>Dashboard</b><small>Tout ton poker en un coup d'œil</small></span><i aria-hidden="true">↓</i></a></li>
+        <li><a href="#sessions"><span class="s">♣</span><span><b>Sessions</b><small>Tes résultats, toutes rooms confondues</small></span><i aria-hidden="true">↓</i></a></li>
+        <li><a href="#schedule"><span class="s"><svg class="clock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span><span><b>Schedule</b><small>Ton programme, sans le recopier</small></span><i aria-hidden="true">↓</i></a></li>
+        <li><a href="#mental"><span class="s">♥</span><span><b>Mental</b><small>Un vrai travail, sur la durée</small></span><i aria-hidden="true">↓</i></a></li>
+        <li><a href="#cap"><span class="s">♦</span><span><b>Cap</b><small>Tes objectifs et ton planning</small></span><i aria-hidden="true">↓</i></a></li>
+        <li><a href="#compta"><span class="s">€</span><span><b>Comptabilité</b><small>Ton argent et tes impôts</small></span><i aria-hidden="true">↓</i></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <nav class="f-tabs" aria-label="Aller à une fonctionnalité">
+    <div class="wrap f-tabs-in">
+      <a href="#dashboard">Dashboard</a><a href="#sessions">Sessions</a><a href="#schedule">Schedule</a><a href="#mental">Mental</a><a href="#cap">Cap</a><a href="#compta">Comptabilité</a>
+      <span class="f-mark" aria-hidden="true"></span>
+    </div>
+  </nav>
+
+  <article class="feat" id="dashboard">
+    <div class="wrap feat-in">
+      <div class="feat-text">
+        <p class="feat-k" aria-hidden="true">♠</p>
+        <h2>Tout ton poker en un coup d'œil.</h2>
+        <p class="feat-lead">Huit chiffres, ta courbe et ton objectif du mois. Tu ouvres RAIL, tu sais où tu en es.</p>
+        <dl class="feat-dl">
+          <div><dt>Les chiffres</dt><dd>Bankroll, ROI, € de l'heure, buy-in moyen, tournois, soirées, ta meilleure et ta pire soirée.</dd></div>
+          <div><dt>Ta courbe</dt><dd>Toutes tes rooms ensemble, ou une à une, sur la période que tu choisis.</dd></div>
+          <div><dt>Le mois</dt><dd>Ton objectif du mois et tes cibles, d'un seul regard.</dd></div>
+          <div><dt>Les périodes</dt><dd>Tout, l'année, le mois, la semaine : un clic pour passer de l'un à l'autre.</dd></div>
+        </dl>
+      </div>
+      <figure class="shot"><img src="img/dashboard.webp" width="2160" height="1350" alt="Le Dashboard : huit chiffres, la courbe de résultats sur toutes les rooms et l'objectif du mois."><figcaption>Chiffres d'un joueur inventé.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="feat is-flip" id="sessions">
+    <div class="wrap feat-in">
+      <div class="feat-text">
+        <p class="feat-k" aria-hidden="true">♣</p>
+        <h2>Tes résultats, toutes rooms confondues.</h2>
+        <p class="feat-lead">Même les rooms qu'aucun tracker ne suit : tu notes ton solde après la session, RAIL calcule le résultat.</p>
+        <dl class="feat-dl">
+          <div><dt>Le mois</dt><dd>Résultat, tournois joués, buy-in moyen, temps de jeu et € de l'heure.</dd></div>
+          <div><dt>Chaque soirée</dt><dd>Room par room : buy-in, cash-out, résultat et solde après.</dd></div>
+          <div><dt>Ta bankroll</dt><dd>Une par room. Un dépôt ou un retrait n'est jamais compté comme un gain ni une perte.</dd></div>
+          <div><dt>Les devises</dt><dd>Une room en dollars ou en USDT garde sa devise, au taux que tu indiques, figé sur chaque opération.</dd></div>
+        </dl>
+      </div>
+      <figure class="shot"><img src="img/pilier-sessions.webp" width="2082" height="644" loading="lazy" alt="Le mois dans Sessions : résultat, tournois joués, buy-in moyen, temps de jeu et bankroll de chaque room."><figcaption>Chiffres d'un joueur inventé.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="feat" id="schedule">
+    <div class="wrap feat-in">
+      <div class="feat-text">
+        <p class="feat-k" aria-hidden="true"><svg class="clock" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></p>
+        <h2>Ton schedule, sans le recopier.</h2>
+        <p class="feat-lead">Fini les tournois cherchés, copiés et collés un par un dans un tableur. RAIL repère, dans tes parties, les tournois que tu joues vraiment et crée tout seul ton schedule régulier, jour par jour.</p>
+        <dl class="feat-dl">
+          <div><dt>Ton régulier</dt><dd>Créé tout seul, à la bonne heure, et il suit les changements de chaque room. Tu le modifies quand tu veux.</dd></div>
+          <div><dt>Tes priorités</dt><dd>Chaque tournoi du soir en haute, moyenne ou faible priorité.</dd></div>
+          <div><dt>Les filtres</dt><dd>Par room, par format (freezeout, PKO, mystery, super KO, satellite), à partir d'une heure.</dd></div>
+          <div><dt>Séries et festivals</dt><dd>Bientôt : mis à jour tout seuls, dans un onglet à part.</dd></div>
+        </dl>
+      </div>
+      <figure class="shot"><img src="img/pilier-schedule.webp" width="2120" height="1287" loading="lazy" alt="Le Schedule d'un vendredi soir : les tournois rangés en haute, moyenne et faible priorité."><figcaption>Tournois et joueur inventés.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="feat is-flip" id="mental">
+    <div class="wrap feat-in">
+      <div class="feat-text">
+        <p class="feat-k" aria-hidden="true">♥</p>
+        <h2>Un vrai travail mental, sur la durée.</h2>
+        <p class="feat-lead">Pas un carnet de plus à ouvrir : RAIL te dit quoi faire ce soir, cette semaine et ce mois-ci, et te fait progresser rang après rang.</p>
+        <dl class="feat-dl">
+          <div><dt>Le Fil</dt><dd>Ce que tu as à faire aujourd'hui, cette semaine et ce mois-ci, au même endroit.</dd></div>
+          <div><dt>Le rituel</dt><dd>Un warm up avant de jouer, un cooldown après. Les questions s'adaptent à ce que tu dis de toi.</dd></div>
+          <div><dt>Le parcours</dt><dd>Six rangs, du Neuf à l'As : ton identité, toi à la table, le tilt, apprendre de tes soirées, ta direction, tenir seul.</dd></div>
+          <div><dt>« Ça chauffe ? »</dt><dd>Quand le tilt monte, un bouton te guide pas à pas.</dd></div>
+        </dl>
+      </div>
+      <div class="shots">
+        <figure class="shot"><img src="img/pilier-fil.webp" width="2088" height="1028" loading="lazy" alt="Le Fil : le warm up du jour, les prochains tournois, les étapes de la semaine et les objectifs du mois."></figure>
+        <figure class="shot"><img src="img/pilier-mental.webp" width="2200" height="1368" loading="lazy" alt="Le Parcours : six rangs du Neuf à l'As et les étapes du rang en cours."><figcaption>Exemple d'un joueur inventé.</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="feat" id="cap">
+    <div class="wrap feat-in">
+      <div class="feat-text">
+        <p class="feat-k" aria-hidden="true">♦</p>
+        <h2>Tes objectifs et ton planning, tenus.</h2>
+        <p class="feat-lead">Tu poses tes cibles, RAIL compte pour toi et te dit si tu es dans le rythme.</p>
+        <dl class="feat-dl">
+          <div><dt>La semaine</dt><dd>Ton agenda et tes objectifs de la semaine.</dd></div>
+          <div><dt>Le mois</dt><dd>Tes cibles : soirées, sport, travail hors table, tes notes sur 10, et où tu devrais en être.</dd></div>
+          <div><dt>L'année</dt><dd>Ta vision et tes douze mois sur une seule ligne.</dd></div>
+          <div><dt>Les bilans</dt><dd>Un bilan mensuel et un bilan annuel, préparés avec tes vrais chiffres.</dd></div>
+        </dl>
+      </div>
+      <figure class="shot is-tall"><img src="img/pilier-cap.webp" width="997" height="1232" loading="lazy" alt="Les cibles du mois dans Cap : soirées, hors-table, sport et notes sur 10."><figcaption>Chiffres d'un joueur inventé.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="feat is-flip" id="compta">
+    <div class="wrap feat-in">
+      <div class="feat-text">
+        <p class="feat-k" aria-hidden="true">€</p>
+        <h2>Ton argent, au centime près.</h2>
+        <p class="feat-lead">Tes comptes, tes rooms, tes mouvements et tes impôts. Une seule bankroll : les vrais soldes.</p>
+        <dl class="feat-dl">
+          <div><dt>Ton capital</dt><dd>Banques et rooms ensemble, avec ta courbe mois par mois.</dd></div>
+          <div><dt>Jusqu'où jouer</dt><dd>Ce que ta bankroll couvre au quotidien, et le budget de tes shots.</dd></div>
+          <div><dt>Les mouvements</dt><dd>Dépôts, retraits et rakeback. Chaque mois, RAIL te dit si le compte est bon.</dd></div>
+          <div><dt>Impôts et staking</dt><dd>Ce qui est déclaré, ce qui est payé, et qui doit quoi dans tes deals.</dd></div>
+        </dl>
+      </div>
+      <figure class="shot"><img src="img/pilier-compta.webp" width="2058" height="1320" loading="lazy" alt="Le capital : total, courbe mois par mois, et ce que la bankroll permet de jouer."><figcaption>Chiffres d'un joueur inventé.</figcaption></figure>
+    </div>
+  </article>
+
+  <section class="section" style="padding-top:40px">
+    <div class="wrap">
+      <div class="f-soon">
+        <h2>Et bientôt.</h2>
+        <div><b>Coaching</b><p>Un coach et ses élèves, chacun avec son compte, qui travaillent ensemble dans RAIL.</p></div>
+        <div><b>Séries partagées</b><p>Les séries et festivals des rooms, ajoutés tout seuls à ton schedule.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap trial">
+      <div>
+        <h2>Tu fais partie des premiers.</h2>
+        <p>RAIL est en version d'essai : gratuit, et il va bouger. Ce qui te bloque, ce qui te manque, ce qui te plaît : dis-le moi sur Discord, en message privé. Chaque retour compte.</p>
+      </div>
+      <div class="cta">
+        <a class="btn btn-gold" href="https://github.com/Peaaky/rail/releases/latest/download/RAIL-Setup.exe">Télécharger pour Windows</a>
+        <p class="cta-note"><a href="index.html#installer">Comment l'installer</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="rail" style="--mark:50%;margin-bottom:64px"></div>
+  <img src="img/logo.webp" alt="" width="800" height="1200">
+  <p class="tag">« Where grinders become Aces. »</p>
+  <small>RAIL · version d'essai 1.2.0 · Windows 10 et 11</small>
+</footer>
+
+<script>
+// Les onglets : le losange de laiton glisse sous la fonctionnalité qu'on lit (comme dans le bandeau de RAIL).
+(function(){
+  var tabs = [].slice.call(document.querySelectorAll('.f-tabs a')), mark = document.querySelector('.f-mark');
+  var feats = tabs.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function place(i){
+    tabs.forEach(function(a, k){ if(k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    var a = tabs[i]; if(!a) { mark.classList.remove('on'); return; }
+    mark.style.width = a.offsetWidth + 'px';
+    mark.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+    mark.classList.add('on');
+  }
+  var cur = -1;
+  function spy(){
+    var y = innerHeight * 0.35, i = -1;
+    feats.forEach(function(f, k){ if(f.getBoundingClientRect().top <= y) i = k; });
+    if(feats[feats.length - 1].getBoundingClientRect().bottom < y) i = -1;
+    if(i !== cur){ cur = i; place(i); }
+  }
+  addEventListener('scroll', spy, { passive:true });
+  addEventListener('resize', function(){ cur = -2; spy(); });
+  spy();
+})();
+</script>
+</body>
+</html>
