@@ -207,14 +207,7 @@
     var cx = m.left + m.width / 2 - H.left, cy = m.top + m.height / 2 - H.top, rad = m.width / 2, out = '';
     function path(x1, y1, x2, y2, i){ var k = (x2 - x1) * .5; return '<path style="--i:' + i + '" d="M' + x1 + ' ' + y1 + ' C' + (x1 + k) + ' ' + y1 + ' ' + (x2 - k) + ' ' + y2 + ' ' + x2 + ' ' + y2 + '"/>'; }
     hub.querySelectorAll('.scatter li').forEach(function(li, i){ var b = li.getBoundingClientRect(); out += path(b.right - H.left + 6, b.top + b.height / 2 - H.top, cx - rad, cy, i); });
-    // À droite, UN seul trait : il sort du pique, devient une rambarde qui longe les sections et dessert chacune.
-    var li = [].slice.call(hub.querySelectorAll('.sections li')).map(function(e){ var b = e.getBoundingClientRect(); return { x: b.left - H.left - 4, y: b.top + b.height / 2 - H.top }; });
-    if(li.length){
-      var sx = Math.round((cx + rad + li[0].x) / 2), top = li[0].y, bot = li[li.length - 1].y;
-      var d = 'M' + (cx + rad) + ' ' + cy + ' H' + sx + ' M' + sx + ' ' + cy + ' V' + top + ' M' + sx + ' ' + cy + ' V' + bot;
-      li.forEach(function(p){ d += ' M' + sx + ' ' + p.y + ' H' + p.x; });
-      out += '<path class="trunk" style="--i:7" d="' + d + '"/>';
-    }
+    hub.querySelectorAll('.sections li').forEach(function(li, i){ var b = li.getBoundingClientRect(); out += path(cx + rad, cy, b.left - H.left - 6, b.top + b.height / 2 - H.top, i + 7); });
     svg.innerHTML = out;
     svg.querySelectorAll('path').forEach(function(p){ p.style.setProperty('--len', Math.ceil(p.getTotalLength())); });
   }
