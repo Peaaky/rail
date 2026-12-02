@@ -7,7 +7,7 @@
 <meta name="description" content="RAIL rassemble tout ce dont un grinder a besoin : résultats de toutes tes rooms, sessions, objectifs, planning et un vrai travail mental. Version d'essai gratuite pour Windows.">
 <link rel="icon" href="favicon.ico">
 <link rel="stylesheet" href="fonts/fonts.css?v=4">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -15,8 +15,9 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#"><img src="img/logo-mark.webp" alt="" width="30" height="30"><b>RAIL</b></a>
-    <nav aria-label="Sur cette page"><a href="fonctionnalites.html">Fonctionnalités</a><a href="#installer">Installer</a><a href="#questions">Questions</a></nav>
-    <a class="btn btn-line" href="#telecharger">Télécharger</a>
+    <nav id="menu" aria-label="Sur cette page"><a href="fonctionnalites.html">Fonctionnalités</a><a href="#installer">Installer</a><a href="#questions">Questions</a></nav>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a class="btn btn-line top-dl" href="#telecharger">Télécharger</a>
   </div>
   <div class="rail" style="--mark:38%"></div>
 </header>
@@ -36,7 +37,7 @@
         </div>
       </div>
       <div>
-        <figure class="shot"><img src="img/dashboard.webp" width="2160" height="1350" alt="Le Dashboard de RAIL : bankroll, ROI, courbe de résultats sur toutes les rooms et objectifs du mois."></figure>
+        <figure class="shot"><picture><source media="(max-width:600px)" srcset="img/m-dashboard.webp"><img src="img/dashboard.webp" width="2160" height="1350" alt="Le Dashboard de RAIL : bankroll, ROI, courbe de résultats sur toutes les rooms et objectifs du mois."></picture></figure>
         <p class="caption">Chiffres d'un joueur inventé.</p>
       </div>
     </div>
@@ -79,7 +80,7 @@
         <div class="p-text">
           <span class="suit" aria-hidden="true">♣</span>
           <h3>Tes résultats, toutes rooms confondues.</h3>
-          <p>Même les rooms qu'aucun tracker ne suit : tu notes ton solde après la session, RAIL calcule le résultat.</p>
+          <p>Même les rooms qu'aucun tracker ne suit : tu notes ton solde après la session, RAIL calcule le résultat.</p>
           <ul class="facts">
             <li>Résultat, ROI, € de l'heure et ABI, par mois et par room</li>
             <li>Une bankroll par room, avec ses dépôts et ses retraits</li>
@@ -87,7 +88,7 @@
           </ul>
           <a class="more" href="fonctionnalites.html#sessions">En savoir plus →</a>
         </div>
-        <div><figure class="shot"><img src="img/pilier-sessions.webp" width="2082" height="644" loading="lazy" alt="Le mois dans Sessions : résultat, tournois joués, ABI, temps de jeu, et la bankroll de chaque room."></figure><p class="caption">Chiffres d'un joueur inventé.</p></div>
+        <div><figure class="shot"><picture><source media="(max-width:600px)" srcset="img/m-sessions.webp"><img src="img/pilier-sessions.webp" width="2082" height="644" loading="lazy" alt="Le mois dans Sessions : résultat, tournois joués, ABI, temps de jeu, et la bankroll de chaque room."></picture></figure><p class="caption">Chiffres d'un joueur inventé.</p></div>
       </article>
       <article class="pillar">
         <div class="p-text">
@@ -96,12 +97,12 @@
           <p>Fini les tournois cherchés, copiés et collés un par un dans un tableur. RAIL repère, dans tes parties, les tournois que tu joues vraiment et crée tout seul ton schedule régulier, jour par jour, à la bonne heure. Tu le modifies quand tu veux.</p>
           <ul class="facts">
             <li>Il suit les changements de chaque room</li>
-            <li>Tes tournois du soir classés : haute, moyenne, faible priorité</li>
-            <li>Séries et festivals mis à jour tout seuls : bientôt</li>
+            <li>Tes tournois du soir classés : haute, moyenne, faible priorité</li>
+            <li>Séries et festivals mis à jour tout seuls : bientôt</li>
           </ul>
           <a class="more" href="fonctionnalites.html#schedule">En savoir plus →</a>
         </div>
-        <div><figure class="shot"><img src="img/pilier-schedule.webp" width="2120" height="1287" loading="lazy" alt="Le Schedule d'un vendredi soir : les tournois rangés en trois colonnes, haute, moyenne et faible priorité."></figure><p class="caption">Tournois et joueur inventés.</p></div>
+        <div><figure class="shot"><picture><source media="(max-width:600px)" srcset="img/m-schedule.webp"><img src="img/pilier-schedule.webp" width="2120" height="1287" loading="lazy" alt="Le Schedule d'un vendredi soir : les tournois rangés en trois colonnes, haute, moyenne et faible priorité."></picture></figure><p class="caption">Tournois et joueur inventés.</p></div>
       </article>
       <article class="pillar">
         <div class="p-text">
@@ -110,12 +111,12 @@
           <p>Un warm up avant de jouer, un cooldown après. Il s'adapte à ce que tu dis de toi. Puis six rangs, du Neuf à l'As, qui s'ouvrent l'un après l'autre.</p>
           <ul class="facts">
             <li>Le rituel du soir en quelques minutes</li>
-            <li>Chaque rang a un but : ton identité, le tilt, apprendre de tes soirées…</li>
+            <li>Chaque rang a un but : ton identité, le tilt, apprendre de tes soirées…</li>
             <li>Le travail du mois, de la semaine et du jour, au même endroit</li>
           </ul>
           <a class="more" href="fonctionnalites.html#mental">En savoir plus →</a>
         </div>
-        <div><figure class="shot"><img src="img/pilier-mental.webp" width="2200" height="1368" loading="lazy" alt="Le Parcours mental : six rangs du Neuf à l'As, et les étapes du rang en cours."></figure><p class="caption">Exemple d'un nouveau joueur.</p></div>
+        <div><figure class="shot"><picture><source media="(max-width:600px)" srcset="img/m-fil.webp"><img src="img/pilier-mental.webp" width="2200" height="1368" loading="lazy" alt="Le Parcours mental : six rangs du Neuf à l'As, et les étapes du rang en cours."></picture></figure><p class="caption">Exemple d'un nouveau joueur.</p></div>
       </article>
       <article class="pillar">
         <div class="p-text">
@@ -123,7 +124,7 @@
           <h3>Tes objectifs et ton planning, tenus.</h3>
           <p>Tes cibles du mois, ton agenda de la semaine, tes bilans. RAIL te dit où tu en es, sans que tu aies à compter.</p>
           <ul class="facts">
-            <li>Cibles du mois : soirées, sport, travail hors table, tes notes</li>
+            <li>Cibles du mois : soirées, sport, travail hors table, tes notes</li>
             <li>Bilan mensuel et bilan annuel</li>
             <li>Comptabilité et impôts dans la même appli</li>
           </ul>
@@ -138,7 +139,7 @@
     <div class="wrap ledger-in">
       <h2>Tes données, bien gardées.</h2>
       <div><b>Ton accès protégé</b><p>Un compte avec mot de passe, et un code de secours pour le retrouver si tu l'oublies.</p></div>
-      <div><b>Une priorité</b><p>La sécurité de tes données est un chantier permanent. Déjà : une mise à jour ou une désinstallation ne touche jamais tes données.</p></div>
+      <div><b>Une priorité</b><p>La sécurité de tes données est un chantier permanent. Déjà : une mise à jour ou une désinstallation ne touche jamais tes données.</p></div>
       <div><b>Sauvegardé tout seul</b><p>Une sauvegarde au démarrage, puis toutes les heures. Tu peux revenir en arrière.</p></div>
     </div>
   </section>
@@ -147,9 +148,9 @@
     <div class="wrap">
       <h2 style="font-size:clamp(36px,4vw,56px)">Installer RAIL en trois étapes.</h2>
       <ol class="steps">
-        <li><h3>Télécharge</h3><p>Clique sur « Télécharger pour Windows ». Le fichier s'appelle <b>RAIL-Setup.exe</b>.</p></li>
-        <li><h3>Ouvre-le</h3><p>RAIL est une version d'essai, pas encore signée : Windows peut afficher un avertissement. C'est normal.</p>
-          <div class="smart"><b>« Windows a protégé votre PC »</b>Clique sur<br><span>Informations complémentaires</span><span>Exécuter quand même</span></div></li>
+        <li><h3>Télécharge</h3><p>Clique sur « Télécharger pour Windows ». Le fichier s'appelle <b>RAIL-Setup.exe</b>.</p></li>
+        <li><h3>Ouvre-le</h3><p>RAIL est une version d'essai, pas encore signée : Windows peut afficher un avertissement. C'est normal.</p>
+          <div class="smart"><b>« Windows a protégé votre PC »</b>Clique sur<br><span>Informations complémentaires</span><span>Exécuter quand même</span></div></li>
         <li><h3>Crée ton compte</h3><p>Un e-mail et un mot de passe, puis quelques questions pour régler RAIL sur toi. Un raccourci RAIL apparaît sur ton Bureau.</p></li>
       </ol>
     </div>
@@ -159,11 +160,11 @@
     <div class="wrap trial">
       <div>
         <h2>Tu fais partie des premiers.</h2>
-        <p>RAIL est en version d'essai : gratuit, et il va bouger. Ce qui te bloque, ce qui te manque, ce qui te plaît : dis-le moi sur Discord, en message privé. Chaque retour compte.</p>
+        <p>RAIL est en version d'essai : gratuit, et il va bouger. Ce qui te bloque, ce qui te manque, ce qui te plaît : dis-le moi sur Discord, en message privé. Chaque retour compte.</p>
       </div>
       <div class="cta">
         <a class="btn btn-gold" href="https://github.com/Peaaky/rail/releases/latest/download/RAIL-Setup.exe">Télécharger pour Windows</a>
-        <p class="cta-note">Tes retours : en message privé sur Discord.</p>
+        <p class="cta-note">Tes retours : en message privé sur Discord.</p>
       </div>
     </div>
   </section>
@@ -172,10 +173,10 @@
     <div class="wrap faq">
       <h2>Tes questions.</h2>
       <div>
-        <details><summary>C'est gratuit ?</summary><p>Oui, pendant toute la version d'essai.</p></details>
-        <details><summary>Ça marche sur Mac ?</summary><p>Pas pour l'instant : RAIL est fait pour Windows 10 et 11.</p></details>
-        <details><summary>Comment avoir une nouvelle version ?</summary><p>Télécharge-la ici et lance-la : RAIL se met à jour, tes données restent.</p></details>
-        <details><summary>Et si je veux l'enlever ?</summary><p>Passe par « Applications installées » dans Windows. Tes données sont gardées, au cas où tu reviendrais.</p></details>
+        <details><summary>C'est gratuit ?</summary><p>Oui, pendant toute la version d'essai.</p></details>
+        <details><summary>Ça marche sur Mac ?</summary><p>Pas pour l'instant : RAIL est fait pour Windows 10 et 11.</p></details>
+        <details><summary>Comment avoir une nouvelle version ?</summary><p>Télécharge-la ici et lance-la : RAIL se met à jour, tes données restent.</p></details>
+        <details><summary>Et si je veux l'enlever ?</summary><p>Passe par « Applications installées » dans Windows. Tes données sont gardées, au cas où tu reviendrais.</p></details>
       </div>
     </div>
   </section>
@@ -184,7 +185,7 @@
 <footer class="foot">
   <div class="rail" style="--mark:50%;margin-bottom:64px"></div>
   <img src="img/logo.webp" alt="" width="800" height="1200">
-  <p class="tag">« Where grinders become Aces. »</p>
+  <p class="tag">« Where grinders become Aces. »</p>
   <small>RAIL · version d'essai 1.2.1 · Windows 10 et 11</small>
 </footer>
 
@@ -219,5 +220,6 @@
   addEventListener('resize', function(){ if(drawn) draw(); });
 })();
 </script>
+<script src="site.js?v=1"></script>
 </body>
 </html>

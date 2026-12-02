@@ -256,3 +256,82 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
   .chap-head p{text-align:left;}
   .chap-side{grid-template-columns:1fr;}
 }
+
+/* ══ Téléphone et petits écrans (02/12/2026) ══════════════════ */
+.hero-in > *,.f-top-in > *,.pillar > *,.feat-in > *{min-width:0;}
+.menu-btn{display:none;width:44px;height:44px;margin-left:auto;padding:0;border:1px solid rgba(var(--gold-rgb),.45);border-radius:12px;background:none;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;}
+.menu-btn span{display:block;width:18px;height:2px;border-radius:2px;background:var(--text);transition:transform .25s var(--ease), opacity .2s;}
+.menu-open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.menu-open .menu-btn span:nth-child(2){opacity:0;}
+.menu-open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.on-pc p{font-size:16px;color:var(--text-muted);line-height:1.5;max-width:30em;}
+.on-pc p b{color:var(--text);font-weight:600;}
+.on-pc-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+.on-pc-btns .btn{padding:14px 22px;font-family:var(--sans);}
+.on-pc .btn-gold{border:0;}
+.on-pc .btn-line{background:none;color:var(--text);}
+.on-pc .on-pc-done{margin-top:10px;font-size:14px;color:var(--gold-soft);min-height:1.4em;}
+.is-phone a[href*="RAIL-Setup.exe"],.is-phone .cta-note{display:none;}
+.is-phone .cta{display:block;}
+
+@media (max-width:860px){
+  .top nav{display:none;}
+  .menu-btn{display:flex;}
+  .top .btn-line{margin-left:0;}
+  .menu-open .top nav{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:74px;margin:0;padding:8px 20px 16px;background:var(--bg-2);border-bottom:1px solid rgba(var(--gold-rgb),.45);box-shadow:0 18px 30px -18px rgba(var(--ink-rgb),.9);}
+  .menu-open .top nav a{padding:14px 4px;font-size:17px;color:var(--text);border-bottom:1px solid var(--border-soft);}
+  .menu-open .top nav a:last-child{border-bottom:0;}
+  .top-in{gap:12px;}
+}
+@media (max-width:860px){
+  .fmast-in{justify-content:space-between;gap:0;}
+  .fmast a{font-size:0;gap:0;padding:12px 6px;}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 40px);}
+  .is-phone .top-dl{display:none;}
+  .hero{padding-top:44px;}
+  .hero h1{font-size:40px;}
+  .hero h1 em{white-space:normal;}
+  .lead{font-size:17px;margin-top:20px;}
+  .cta{margin-top:28px;}
+  .hero-rail{margin-top:56px;}
+  .section{padding:72px 0;}
+  .kicker-free h2{font-size:32px;}
+  .intro{font-size:17px;}
+  .hub{margin-top:36px;gap:18px;}
+  .scatter{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .scatter li{margin:0 !important;padding:7px 10px;font-size:13px;line-height:1.35;text-decoration:line-through;text-decoration-color:rgba(var(--gold-rgb),.7);}
+  .js .hub.is-in .scatter li,.js .hub:not(.is-in) .scatter li{transform:none;opacity:.7;}
+  .medal{width:84px;}
+  .sections{gap:8px;}
+  .sections li{padding:11px 14px;gap:10px;}
+  .sections span:last-child{font-size:13px;}
+  .hub-say{margin-top:30px;font-size:19px;}
+  .pillars{gap:80px;}
+  .pillar{gap:28px;}
+  .pillar h3,.pillar h2{font-size:28px;}
+  .pillar p{font-size:17px;}
+  .ledger-in{grid-template-columns:1fr;}
+  .ledger h2{padding:40px 0 8px;font-size:28px;}
+  .ledger-in > div,.ledger-in > div:nth-child(even){border-left:0;padding:20px 0;border-top:1px solid var(--border);}
+  .ledger-in > div:last-child{padding-bottom:40px;}
+  .steps{margin-top:36px;}
+  .trial{padding:32px 22px;gap:26px;}
+  .faq{gap:28px;}
+  summary{font-size:17px;}
+  .f-top{padding:44px 0 56px;}
+  .f-top-in{gap:44px;}
+  .f-top h1{font-size:42px;}
+  .fmast-in{justify-content:space-between;gap:0;}
+  .fmast a{font-size:0;gap:0;padding:12px 6px;}
+  .chap{padding:56px 0 64px;scroll-margin-top:124px;}
+  .chap-head{margin-bottom:24px;gap:14px;}
+  .chap-head h2{font-size:30px;gap:12px;}
+  .chap-head h2 .tok{width:38px;height:38px;font-size:19px;}
+  .chap-head p{font-size:18px;}
+  .opens{grid-template-columns:1fr;}
+  .shot-stack .shot + .shot{display:none;}
+  .soon{padding-bottom:64px;}
+  .soon h2{margin-right:0;}
+}
