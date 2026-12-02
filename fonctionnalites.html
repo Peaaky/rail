@@ -22,22 +22,28 @@
 </header>
 
 <main>
-  <!-- L'écran d'accueil de RAIL : le pique au centre, une plaque par partie -->
-  <section class="launch">
-    <div class="wrap">
-      <h1>Une plaque, une partie de RAIL.</h1>
-      <p class="launch-sub">Choisis une plaque, tu arrives sur ce qu'elle fait.</p>
-      <div class="stage">
-        <div class="stage-logo"><img src="img/logo.webp" alt="RAIL" width="800" height="1200"></div>
-        <nav class="plates" aria-label="Les parties de RAIL">
-          <a class="plate" href="#dashboard" style="--px:72%;--py:6%"><span class="p-suit">♠</span><b>Dashboard</b><span>Tout ton poker en un coup d'œil</span></a>
-          <a class="plate" href="#sessions" style="--px:80%;--py:40%"><span class="p-suit">♣</span><b>Sessions</b><span>Tes résultats, toutes rooms confondues</span></a>
-          <a class="plate" href="#schedule" style="--px:70%;--py:76%"><span class="p-suit"><svg class="clock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span><b>Schedule</b><span>Ton programme, sans le recopier</span></a>
-          <a class="plate" href="#mental" style="--px:6%;--py:76%"><span class="p-suit">♥</span><b>Mental</b><span>Un vrai travail, sur la durée</span></a>
-          <a class="plate" href="#cap" style="--px:0%;--py:40%"><span class="p-suit">♦</span><b>Cap</b><span>Tes objectifs et ton planning</span></a>
-          <a class="plate" href="#compta" style="--px:8%;--py:6%"><span class="p-suit euro">€</span><b>Comptabilité</b><span>Ton argent et tes impôts</span></a>
-        </nav>
+  <!-- L'accroche, et la ligne de laiton : un arrêt par partie de RAIL -->
+  <section class="f-top">
+    <div class="wrap f-top-in">
+      <div>
+        <h1>Six parties.<br>Un seul RAIL.<br><em>Plus rien d'éparpillé.</em></h1>
+        <p class="lead">Ce que fait chaque partie de RAIL, avant, pendant et après tes sessions. Ce que tu notes à un endroit sert partout ailleurs.</p>
+        <div class="cta">
+          <a class="btn btn-gold" href="https://github.com/Peaaky/rail/releases/latest/download/RAIL-Setup.exe">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 17h12"/></svg>
+            Télécharger pour Windows
+          </a>
+          <p class="cta-note"><b>Version d'essai gratuite</b><br>Windows 10 et 11 · 34 Mo</p>
+        </div>
       </div>
+      <nav class="stops" aria-label="Les parties de RAIL">
+        <a href="#dashboard"><span class="tok">♠</span><span><b>Dashboard</b><small>Tout ton poker en un coup d'œil</small></span></a>
+        <a href="#sessions"><span class="tok">♣</span><span><b>Sessions</b><small>Tes résultats, toutes rooms confondues</small></span></a>
+        <a href="#schedule"><span class="tok"><svg class="clock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span><span><b>Schedule</b><small>Ton programme, sans le recopier</small></span></a>
+        <a href="#mental"><span class="tok">♥</span><span><b>Mental</b><small>Un vrai travail, sur la durée</small></span></a>
+        <a href="#cap"><span class="tok">♦</span><span><b>Cap</b><small>Tes objectifs et ton planning</small></span></a>
+        <a href="#compta"><span class="tok euro">€</span><span><b>Comptabilité</b><small>Ton argent et tes impôts</small></span></a>
+      </nav>
     </div>
   </section>
 
