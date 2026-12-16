@@ -11,6 +11,20 @@
     document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && html.classList.contains('menu-open')){ setMenu(false); btn.focus(); } });
   }
 
+  // ── La vidéo : le lecteur YouTube remplace l'image au clic (rien n'est demandé à YouTube avant) ──
+  var film = document.querySelector('.film a[data-video]');
+  if(film) film.addEventListener('click', function(e){
+    if(e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + film.dataset.video + '?autoplay=1&rel=0&playsinline=1';
+    f.title = 'Vidéo de présentation de RAIL';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    film.replaceWith(f); f.focus();
+  });
+
   // ── Téléphone : RAIL s'installe sur un PC, on propose de garder le lien ──
   var phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (matchMedia('(pointer: coarse)').matches && innerWidth < 900);
   if(!phone) return;
