@@ -350,3 +350,6 @@ details p{padding:0 0 24px;color:var(--text-muted);max-width:40em;}
   .soon{padding-bottom:64px;}
   .soon h2{margin-right:0;}
 }
+
+/* Work : le petit arbre (même trait que l'horloge du Schedule) */
+svg.tree{width:1em;height:1em;vertical-align:-.12em;}

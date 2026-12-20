@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fonctionnalités · RAIL</title>
-<meta name="description" content="Ce que fait chaque partie de RAIL : Dashboard, Sessions, Schedule, Mental, Cap et Comptabilité.">
+<meta name="description" content="Ce que fait chaque partie de RAIL : Dashboard, Sessions, Schedule, Mental, Work, Cap et Comptabilité.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="img/icone-192.png">
 <link rel="icon" type="image/png" sizes="96x96" href="img/icone-96.png">
@@ -24,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0e1611">
 <link rel="stylesheet" href="fonts/fonts.css?v=4">
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body class="page-f">
 <script>document.documentElement.classList.add('js')</script>
@@ -45,7 +45,7 @@
     <div class="wrap f-top-in">
       <div>
         <h1>Tout ce dont un vrai grinder a besoin, <em>dans le RAIL.</em></h1>
-        <p class="lead">Tes résultats, ton schedule, ton mental, tes objectifs et ta compta : six parties qui se parlent. Ce que tu notes à un endroit sert partout ailleurs, avant, pendant et après tes sessions.</p>
+        <p class="lead">Tes résultats, ton schedule, ton mental, ton travail technique, tes objectifs et ta compta : sept parties qui se parlent. Ce que tu notes à un endroit sert partout ailleurs, avant, pendant et après tes sessions.</p>
         <div class="cta">
           <a class="btn btn-gold" href="https://github.com/Peaaky/rail/releases/latest/download/RAIL-Setup.exe">
             <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 17h12"/></svg>
@@ -59,6 +59,7 @@
         <a href="#sessions"><span class="tok">♣</span><span><b>Sessions</b><small>Tes résultats, toutes rooms confondues</small></span></a>
         <a href="#schedule"><span class="tok"><svg class="clock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span><span><b>Schedule</b><small>Plus simple et organisé</small></span></a>
         <a href="#mental"><span class="tok">♥</span><span><b>Mental</b><small>Un vrai travail, sur la durée</small></span></a>
+        <a href="#work"><span class="tok"><svg class="tree" viewBox="0 0 16 16" aria-hidden="true"><g style="fill:none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V6M8 9.4 4.6 7M8 7.8l3.4-2.6"/><circle cx="8" cy="3.7" r="1.7"/><circle cx="3.4" cy="5.8" r="1.4"/><circle cx="12.6" cy="4.2" r="1.4"/></g></svg></span><span><b>Work</b><small>Ton travail technique, suivi</small></span></a>
         <a href="#cap"><span class="tok">♦</span><span><b>Cap</b><small>Tes objectifs et ton planning</small></span></a>
         <a href="#compta"><span class="tok euro">€</span><span><b>Comptabilité</b><small>Ton argent et tes impôts</small></span></a>
       </nav>
@@ -72,6 +73,7 @@
       <a href="#sessions"><span class="tok">♣</span>Sessions</a>
       <a href="#schedule"><span class="tok"><svg class="clock" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 5.5V10l3 2"/></svg></span>Schedule</a>
       <a href="#mental"><span class="tok">♥</span>Mental</a>
+      <a href="#work"><span class="tok"><svg class="tree" viewBox="0 0 16 16" aria-hidden="true"><g style="fill:none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V6M8 9.4 4.6 7M8 7.8l3.4-2.6"/><circle cx="8" cy="3.7" r="1.7"/><circle cx="3.4" cy="5.8" r="1.4"/><circle cx="12.6" cy="4.2" r="1.4"/></g></svg></span>Work</a>
       <a href="#cap"><span class="tok">♦</span>Cap</a>
       <a href="#compta"><span class="tok euro">€</span>Comptabilité</a>
     </div>
@@ -129,7 +131,24 @@
         <li><b>Le Fil</b><span>Ce que tu as à faire aujourd'hui, cette semaine et ce mois-ci, au même endroit.</span></li>
         <li><b>Le rituel</b><span>Un warm up avant de jouer, un cooldown après, qui s'adaptent à ce que tu dis de toi. Et « Ça chauffe ? » quand le tilt monte.</span></li>
         <li><b>Le parcours</b><span>Six étapes, d'Ancre à As. Puis un tour par an pour relire et comparer, et des virages pour les bons runs, les downswings et les séries.</span></li>
-        <li><b>Les flashcards</b><span>Un système de flashcards intégré : tu révises tes notes de poker, quelques cartes à la fois, à ton rythme.</span></li>
+        <li><b>Le schedule</b><span>Tes tournois du soir, au début ou à la fin de ton warm up.</span></li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="chap" id="work">
+    <div class="wrap">
+      <header class="chap-head"><h2><span class="tok"><svg class="tree" viewBox="0 0 16 16" aria-hidden="true"><g style="fill:none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14V6M8 9.4 4.6 7M8 7.8l3.4-2.6"/><circle cx="8" cy="3.7" r="1.7"/><circle cx="3.4" cy="5.8" r="1.4"/><circle cx="12.6" cy="4.2" r="1.4"/></g></svg></span>Work</h2><p>Ton travail technique : où tu en es, où va ton temps, ce que tu retiens.</p></header>
+      <div class="shot-stack">
+        <figure class="shot"><picture><source media="(max-width:600px)" srcset="img/m-work.webp"><img src="img/work.webp" width="2560" height="1185" loading="lazy" alt="La page principale de Work : les compétences par étape, le graphe des six sujets et la prochaine séance."></picture></figure>
+        <figure class="shot"><img src="img/work-takeaways.webp" width="2112" height="1520" loading="lazy" alt="Les takeaways : la question que RAIL redemande, et la bibliothèque rangée par sujet."></figure>
+      </div>
+      <p class="caption">Exemple d'un joueur inventé.</p>
+      <ul class="opens">
+        <li><b>Tes compétences</b><span>SRP, BvB, pots 3-bet, multiway, KOs, ICM : chaque spot, chaque action, de l'angle mort à l'automatique. Tout se modifie à ta façon.</span></li>
+        <li><b>Le chrono</b><span>Un spot, un type de travail, et le temps se range tout seul. Il peut remplir ton hors-table du soir.</span></li>
+        <li><b>Tes takeaways</b><span>Ce que tu retiens, en une phrase. RAIL te montre ce que tu délaisses et ce qui ne rentre pas.</span></li>
+        <li><b>Les flashcards</b><span>Tes paquets de cartes, à réviser à ton rythme. Le warm up vient les chercher ici.</span></li>
       </ul>
     </div>
   </article>
